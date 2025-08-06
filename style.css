@@ -169,8 +169,10 @@ button:nth-child(2) {
         }
     }
 
-    header{
+    header {
         margin: 0 0.5rem;
+        margin-bottom: 1rem;
+
     }
 
     main {
@@ -179,4 +181,30 @@ button:nth-child(2) {
         justify-content: center;
         margin: 0 0.5rem 1rem 0.5rem;
     }
+
+    .button {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        max-width: none;
+        justify-content: space-evenly;
+
+    }
+}
+
+@media only screen and (max-width: 420px) {
+    :root {
+        font-size: 13px;
+    }
+
+    aside {
+        img {
+            width: 95vw;
+        }
+    }
+
+    .info {
+        width: 85vw;
+    }
+
+
 }
